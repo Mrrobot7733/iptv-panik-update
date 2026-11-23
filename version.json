@@ -1,7 +1,7 @@
 {
   "versionCode": 19,
   "versionName": "1.0.18",
-  "releaseNotes": "• Nuova Interfaccia Stile IPTV Expert: Sidebar sinistra elegante con accesso rapido a Diretta TV, Film, Serie, Preferiti di primo livello e Continua a guardare.\n• Esperienza Mac e Desktop Potenziata: Supporto al tasto Esc per chiudere ricerche e tornare indietro agilmente, e integrazione nativa con i migliori player di sistema (IINA consigliato per macOS e VLC).\n• Aggiornamento In-App Diretto su macOS (.dmg) e Android (.apk).\n• Motore Flussi 4K Ultra HD: Buffer iniziale dinamico calibrato a 10s per streaming 4K fluido senza freeze e avvio immediato a 4s per canali standard 1080p.",
+  "releaseNotes": "• Nuova Interfaccia Stile IPTV Expert: Sidebar sinistra elegante con accesso rapido a Diretta TV, Film, Serie, Preferiti di primo livello e Continua a guardare.\n• Esperienza Mac e Desktop Potenziata: Supporto al tasto Esc per chiudere ricerche e tornare indietro agilmente, e integrazione nativa con i migliori player di sistema (IINA consigliato per macOS e VLC).\n• Aggiornamento In-App Diretto su macOS (.dmg) e Android (.apk).\n• Motore Flussi 4K Ultra HD: Buffer iniziale dinamico calibrato a 10s per streaming 4K fluido senza freeze e avvio immediato a 4s per canali standard 1080p.\n• Downloader Firestick: tinyurl.com/paniktv18",
   "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.18/panik.apk",
   "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.18/IPTvPanik-1.0.18.dmg"
 }
