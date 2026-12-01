@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.19",
-  "releaseNotes": "• Nuove Pagine Film e Serie Arricchite (Stile IPTV Expert 11.9.0): Sfondo backdrop cinematico, cast con foto e ruoli, valutazioni e anteprime episodi recuperati anche se il provider li omette.\n• Riprova o Avvia Subito: Se i dettagli di un film o di una serie non si caricano, puoi riprovare o avviare subito la visione.\n• Schermata Errori Player Chiara: Spiegazione chiara del motivo per cui un canale/video non parte (401/403, 404, limite connessioni, rete o codec) con tasti Riprova e Player Esterno.\n• Skip Intro & Prossimo Episodio: Salta la sigla delle serie e passa subito all'episodio successivo durante i titoli di coda.\n• Download Offline: Scarica film ed episodi e guardali senza connessione nella sezione Offline.\n• Downloader Firestick: tinyurl.com/paniktv19",
-  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.19/panik.apk",
-  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.19/IPTvPanik-1.0.19.dmg"
+  "versionCode": 21,
+  "versionName": "1.0.20",
+  "releaseNotes": "• Pulsante Prossimo Episodio sui Titoli di Coda: Il pulsante Prossimo Episodio compare automaticamente all'inizio dei titoli di coda (ultimi 90-120s) e prende subito il focus sul telecomando Firestick.\n• Lingua Audio e Sottotitoli Ricordati: La lingua audio e i sottotitoli (o la loro disattivazione) scelti su un episodio vengono salvati e ripristinati automaticamente su tutti gli episodi successivi.\n• Include tutte le novità v1.0.19: schede Film/Serie arricchite con backdrop, cast e foto episodi, schermata errori player chiara, Skip Intro e Download Offline.\n• Downloader Firestick: tinyurl.com/paniktv20",
+  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.20/panik.apk",
+  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.20/IPTvPanik-1.0.20.dmg"
 }
