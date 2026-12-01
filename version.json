@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.20",
-  "releaseNotes": "• Pulsante Prossimo Episodio sui Titoli di Coda: Il pulsante Prossimo Episodio compare automaticamente all'inizio dei titoli di coda (ultimi 90-120s) e prende subito il focus sul telecomando Firestick.\n• Lingua Audio e Sottotitoli Ricordati: La lingua audio e i sottotitoli (o la loro disattivazione) scelti su un episodio vengono salvati e ripristinati automaticamente su tutti gli episodi successivi.\n• Include tutte le novità v1.0.19: schede Film/Serie arricchite con backdrop, cast e foto episodi, schermata errori player chiara, Skip Intro e Download Offline.\n• Downloader Firestick: tinyurl.com/paniktv20",
-  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.20/panik.apk",
-  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.20/IPTvPanik-1.0.20.dmg"
+  "versionCode": 22,
+  "versionName": "1.0.21",
+  "releaseNotes": "• Ripristinato Tasto Apertura Menu: Pulsante Menu (☰) sempre visibile nella barra laterale e in alto a sinistra per aprire subito le categorie.\n• Sidebar Scorrevole: La barra laterale ora scorre verticalmente su schermi più bassi (Firestick / TV / smartphone) senza tagliare nessun pulsante.\n• Include tutte le novità della v1.0.20 (Prossimo Episodio sui titoli di coda, salvataggio lingua audio/sottotitoli, schede arricchite e Download Offline).\n• Downloader Firestick: tinyurl.com/paniktv21",
+  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.21/panik.apk",
+  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.21/IPTvPanik-1.0.21.dmg"
 }
