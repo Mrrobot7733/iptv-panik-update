@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.22",
-  "releaseNotes": "• Fix Errore ERROR_CODE_IO_BAD_HTTP_STATUS su Flussi 4K: Fallback automatico dello User-Agent (VLC / Lavf) e dell'estensione contenitore (.mp4 ↔ .mkv) quando il server IPTV o CDN rifiuta la richiesta predefinita.\n• Stop all'Attesa di 20 Secondi: I codici HTTP permanenti (401/403/404/458) attivano subito il fallback intelligente invece di attendere 20 secondi, mostrando il codice HTTP esatto in caso di blocco.\n• Downloader Firestick: tinyurl.com/paniktv22",
-  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.22/panik.apk",
-  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.22/IPTvPanik-1.0.22.dmg"
+  "versionCode": 24,
+  "versionName": "1.0.23",
+  "releaseNotes": "• Fix Cartelle Vuote dopo Filtro Lingua (ITA): L'apertura di cartelle come [IT] NETFLIX, [IT] DISNEY+, ecc. ora filtra istantaneamente dalla cache completa in memoria senza perdere i contenuti.\n• Riconoscimento Categorie ITA Migliorato: Supportati anche suffissi come NETFLIX ITA e SERIE - IT.\n• Downloader Firestick: tinyurl.com/paniktv23",
+  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.23/panik.apk",
+  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.23/IPTvPanik-1.0.23.dmg"
 }
