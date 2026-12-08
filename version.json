@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.25",
-  "releaseNotes": "• Fix Verifica Codice OTP (6 cifre): Fallback automatico su tutti i tipi di verifica Supabase (email / signup / magiclink), pulizia automatica di eventuali spazi nel codice e banner di stato ben visibile.\n• Include tutte le novità della v1.0.24: Sincronizzazione Cloud, Telecomando Firestick migliorato, Trame in italiano, Guarda Trailer e Reset Impostazioni.\n• Downloader Firestick: tinyurl.com/paniktv25",
-  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.25/panik.apk",
-  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.25/IPTvPanik-1.0.25.dmg"
+  "versionCode": 27,
+  "versionName": "1.0.26",
+  "releaseNotes": "• Fix Blocco al 100% su Firestick: Chiusura automatica della finestra di download quando si avvia l'installer di sistema e controllo automatico del permesso 'Installa app sconosciute' su Fire OS.\n• Include tutte le novità della v1.0.25 (Verifica OTP Cloud con fallback, Sync multi-dispositivo, Telecomando Firestick migliorato, Trame IT, Guarda Trailer e Reset Impostazioni).\n• Downloader Firestick: tinyurl.com/paniktv26",
+  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.26/panik.apk",
+  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.26/IPTvPanik-1.0.26.dmg"
 }
