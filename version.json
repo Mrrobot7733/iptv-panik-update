@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.23",
-  "releaseNotes": "• Fix Cartelle Vuote dopo Filtro Lingua (ITA): L'apertura di cartelle come [IT] NETFLIX, [IT] DISNEY+, ecc. ora filtra istantaneamente dalla cache completa in memoria senza perdere i contenuti.\n• Riconoscimento Categorie ITA Migliorato: Supportati anche suffissi come NETFLIX ITA e SERIE - IT.\n• Downloader Firestick: tinyurl.com/paniktv23",
-  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.23/panik.apk",
-  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.23/IPTvPanik-1.0.23.dmg"
+  "versionCode": 25,
+  "versionName": "1.0.24",
+  "releaseNotes": "• Sincronizzazione Cloud (Email + Codice): Salva e sincronizza Playlist, Preferiti e Continua a guardare tra Firestick e Mac. Il login resta salvato.\n• Telecomando Firestick Migliorato: Focus ad alta visibilità ovunque e tastiera che si apre SOLO dopo aver premuto OK.\n• Trame in Italiano: Descrizioni film e serie tradotte/recuperate in italiano.\n• Pulsante Guarda Trailer: Sostituito VLC / Player Esterno nelle schede Film e Serie.\n• Ripristina Impostazioni Iniziali nel menu Impostazioni.\n• Downloader Firestick: tinyurl.com/paniktv24",
+  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.24/panik.apk",
+  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.24/IPTvPanik-1.0.24.dmg"
 }
