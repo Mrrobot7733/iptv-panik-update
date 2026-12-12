@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "releaseNotes": "• Fix Blocco al 100% su Firestick: Chiusura automatica della finestra di download quando si avvia l'installer di sistema e controllo automatico del permesso 'Installa app sconosciute' su Fire OS.\n• Include tutte le novità della v1.0.25 (Verifica OTP Cloud con fallback, Sync multi-dispositivo, Telecomando Firestick migliorato, Trame IT, Guarda Trailer e Reset Impostazioni).\n• Downloader Firestick: tinyurl.com/paniktv26",
-  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.26/panik.apk",
-  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.26/IPTvPanik-1.0.26.dmg"
+  "versionCode": 28,
+  "versionName": "1.0.27",
+  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.27/panik.apk",
+  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.27/IPTvPanik-1.0.27.dmg",
+  "releaseNotes": "v1.0.27: Rimossi i pulsanti Salta Intro e Prossimo Episodio dal player, risolto lo schermo nero al passaggio automatico all episodio successivo su Firestick."
 }
