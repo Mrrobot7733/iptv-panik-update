@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.28",
-  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.28/panik.apk",
-  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.28/IPTvPanik-1.0.28.dmg",
-  "releaseNotes": "v1.0.28: Aggiunte categorie virtuali per genere (Azione, Avventura, Romantico, Commedia, Drammatico, Thriller, Horror, Fantascienza & Fantasy, Crime, Mistero, Animazione, Documentari, ecc.) in Italiano e Inglese sia per le Serie TV che per i Film."
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "apkUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.29/panik.apk",
+  "dmgUrl": "https://github.com/Mrrobot7733/iptv-panik-update/releases/download/v1.0.29/IPTvPanik-1.0.29.dmg",
+  "releaseNotes": "v1.0.29: Risolto il blocco con schermata vuota quando si cambia playlist su Firestick (timeout estesi a 90s per cataloghi grandi, azzeramento stato e categoria precedente al cambio playlist, caricamento veloce per lingua con max 3 richieste parallele, segnalazione errori di rete visibile)."
 }
